@@ -45,3 +45,13 @@ release build; `universal` for arm64 and x86_64 together.
 BSD 3-Clause, see `LICENSE`. `NOTICE.md` is the engine's and travels with every bundle: the
 reverb and chorus coefficients the engine carries are Roland-derived, and a binary that links it
 inherits the terms set out there.
+
+## Use in other projects
+
+The maintainers of Tabula Sonora do not endorse its use in foobar2000 or any of its components, whether through direct integration or through standard plug-in interfaces such as CLAP.
+
+The BSD 3-Clause License does not prohibit such use, and this statement imposes no additional licensing restrictions.
+
+We will not provide development or technical support specifically for such integrations. Technical compatibility does not imply endorsement, affiliation, or cooperation.
+
+Your mileage may vary.
